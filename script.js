@@ -26,9 +26,8 @@ const searchInput = searchForm?.querySelector("input");
 
 searchForm?.addEventListener("submit", (event) => {
   event.preventDefault();
-  if (searchInput?.value.trim()) {
-    document.querySelector("#shop")?.scrollIntoView({ behavior: "smooth" });
-  }
+  const search = searchInput?.value.trim() || "";
+  window.location.href = `browse.html?search=${encodeURIComponent(search)}`;
 });
 
 document.querySelectorAll(".heart").forEach((button) => {
@@ -177,8 +176,23 @@ const locationFilter = document.querySelector("[data-location-filter]");
 const pickupFilter = document.querySelector("[data-pickup-filter]");
 const priceSort = document.querySelector("[data-price-sort]");
 const clearFilters = document.querySelector("[data-clear-filters]");
+const emptyBrowseMessage = document.querySelector("[data-browse-empty]");
 const productsContainer = document.querySelector(".browse-products");
-let selectedCategory = "all";
+const browseParams = new URLSearchParams(window.location.search);
+const availableCategories = new Set(
+  [...document.querySelectorAll(".filter-pills button")].map((button) => button.dataset.category)
+);
+const requestedCategory = browseParams.get("category") || "all";
+let selectedCategory = availableCategories.has(requestedCategory) ? requestedCategory : "all";
+
+if (browseSearch && browseParams.has("search")) {
+  browseSearch.value = browseParams.get("search");
+}
+if (browseSearch && window.location.hash === "#browse-search") {
+  browseSearch.focus();
+}
+document.querySelector(".filter-pills button.active")?.classList.remove("active");
+document.querySelector(`.filter-pills button[data-category="${selectedCategory}"]`)?.classList.add("active");
 
 function applyBrowseFilters() {
   const query = browseSearch?.value.trim().toLowerCase() || "";
@@ -194,6 +208,9 @@ function applyBrowseFilters() {
     const matchesPickup = pickup === "all" || card.dataset.pickup?.split(" ").includes(pickup);
     card.hidden = !(matchesName && matchesCategory && matchesLocation && matchesPickup);
   });
+  if (emptyBrowseMessage) {
+    emptyBrowseMessage.hidden = growerCards.some((card) => !card.hidden);
+  }
 
   const sortOrder = priceSort?.value;
   if (productsContainer && sortOrder === "default") {

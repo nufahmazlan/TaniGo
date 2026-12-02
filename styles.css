@@ -797,6 +797,7 @@ footer { background: var(--green-dark); color: white; }
   grid-template-columns: repeat(4, 1fr);
   gap: 18px;
 }
+.browse-empty { padding: 0 24px 48px; color: var(--muted); font-size: 14px; text-align: center; }
 .grower-card {
   border: 1px solid #e7ece7;
   border-radius: 12px;

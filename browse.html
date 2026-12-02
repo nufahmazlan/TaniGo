@@ -34,9 +34,9 @@
         <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
       <div class="nav-actions">
-        <button class="icon-button" type="button" aria-label="Search">
+        <a class="icon-button" href="browse.html#browse-search" aria-label="Search produce" title="Search produce">
           <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>
-        </button>
+        </a>
         <a class="icon-button" href="order.html" aria-label="View order summary">
           <svg viewBox="0 0 24 24"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L20.5 8H6"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
           <span class="cart-count">0</span>
@@ -62,7 +62,7 @@
       <div class="browse-toolbar">
         <div class="browse-search">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>
-          <input type="search" data-browse-search aria-label="Search produce" placeholder="Search produce or grower">
+          <input id="browse-search" type="search" data-browse-search aria-label="Search produce" placeholder="Search produce or grower">
         </div>
         <div class="browse-selects">
           <label>
@@ -145,7 +145,12 @@
           <div class="grower-card-image"><a href="product.html?id=hill-durian"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Durian_fruit_opened_PJ_DSC_0802.jpg" alt="Opened durian fruit"></a><span class="grower-location">Tenom</span></div>
           <div class="grower-card-info"><span class="grower-name">Tenom Orchard Collective</span><h2><a href="product.html?id=hill-durian">Hill Durian</a></h2><div class="product-details"><span>8 pieces available</span><span>Pickup: Thu & Sat</span></div><div class="grower-card-bottom"><div><strong>RM 38.00</strong><br><span>/ piece</span></div><button type="button" aria-label="Add Hill Durian to cart">+</button></div></div>
         </article>
+        <article class="grower-card" data-category="rice-and-grains" data-location="Tuaran" data-pickup="Tue Sat" data-price="18.00">
+          <div class="grower-card-image"><a href="product.html?id=hill-padi-rice"><img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=600&q=85" alt="Hill padi rice grains"></a><span class="grower-location">Tuaran</span></div>
+          <div class="grower-card-info"><span class="grower-name">Tuaran Heritage Rice</span><h2><a href="product.html?id=hill-padi-rice">Hill Padi Rice</a></h2><div class="product-details"><span>20 bags available</span><span>Pickup: Tue & Sat</span></div><div class="grower-card-bottom"><div><strong>RM 18.00</strong><br><span>/ 2kg</span></div><button type="button" aria-label="Add Hill Padi Rice to cart">+</button></div></div>
+        </article>
       </div>
+      <p class="browse-empty" data-browse-empty hidden>No products match these filters. Try another search or clear filters.</p>
     </section>
   </main>
 
