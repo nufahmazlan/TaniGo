@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TaniGo - Fresh produce and agricultural products from Sabah's local farmers.">
+  <title>TaniGo | Sabah Agricultural Marketplace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#" aria-label="TaniGo home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 44 44">
+            <path class="mark-stem" d="M22 36V18"/>
+            <path class="mark-leaf" d="M21 20C13 20 8 16 8 9c8-1 13 3 13 11Z"/>
+            <path class="mark-leaf" d="M23 16c1-8 6-12 13-12 1 7-4 12-13 12Z"/>
+            <path class="mark-ground" d="M12 36c6-4 14-4 20 0"/>
+          </svg>
+        </span>
+        <span>Tani<span>Go</span></span>
+      </a>
+
+      <nav class="main-nav" id="primary-navigation" aria-label="Main navigation">
+        <a class="active" href="#">Home</a>
+        <a href="browse.html">Shop</a>
+        <a href="#categories">Categories</a>
+        <a href="grower.html">For Farmers</a>
+      </nav>
+      <button class="mobile-menu-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-navigation" data-mobile-menu-toggle>
+        <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+
+      <div class="nav-actions">
+        <button class="icon-button" type="button" aria-label="Search">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>
+        </button>
+        <a class="icon-button" href="order.html" aria-label="View order summary">
+          <svg viewBox="0 0 24 24"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L20.5 8H6"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+          <span class="cart-count">0</span>
+        </a>
+        <a class="icon-button" href="reservations.html" aria-label="My Reservations" title="My Reservations">
+          <svg viewBox="0 0 24 24"><path d="M8 4H5v17h14V4h-3M9 3h6v4H9zM8 11h8M8 15h8M8 19h4"/></svg>
+        </a>
+        <button class="profile-button" type="button">My Account</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> From Sabah's local farms</div>
+          <h1>Fresh from the land,<br><em>straight to you.</em></h1>
+          <p>Shop fresh produce, farm essentials, and local favourites — sourced directly from Sabah's hardworking growers.</p>
+          <form class="search-box" role="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>
+            <input type="search" aria-label="Search products" placeholder="Search for fruits, vegetables, essentials...">
+            <button type="submit">Search</button>
+          </form>
+          <div class="hero-trust">
+            <div class="avatar-stack">
+              <span class="avatar avatar-one">A</span>
+              <span class="avatar avatar-two">J</span>
+              <span class="avatar avatar-three">M</span>
+            </div>
+            <div><strong>4.9/5</strong><span>from happy customers</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Fresh Sabah produce">
+          <div class="sunburst"></div>
+          <div class="produce-card hero-main-image">
+            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=88" alt="Fresh vegetables at a local market">
+          </div>
+          <div class="produce-card hero-small-image">
+            <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=500&q=88" alt="Fresh tropical fruit">
+          </div>
+          <div class="farm-badge">
+            <svg viewBox="0 0 32 32"><path d="M16 27V14"/><path d="M16 18C10 18 7 14 7 9c5-1 9 2 9 9Z"/><path d="M16 14c5-1 9-4 9-9-5 0-9 3-9 9Z"/></svg>
+            <div><strong>100%</strong><span>Local</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories section" id="categories">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">Browse the market</span>
+          <h2>Shop by category</h2>
+        </div>
+        <a class="text-link" href="#shop">View all <span>→</span></a>
+      </div>
+      <div class="category-grid">
+        <a class="category-card" href="#shop">
+          <div class="category-image"><img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=500&q=85" alt="Fresh vegetables"></div>
+          <span>Vegetables</span>
+          <small>32 products</small>
+        </a>
+        <a class="category-card" href="#shop">
+          <div class="category-image"><img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=500&q=85" alt="Fresh tropical fruit"></div>
+          <span>Fruits</span>
+          <small>28 products</small>
+        </a>
+        <a class="category-card" href="#shop">
+          <div class="category-image"><img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=85" alt="Rice grains"></div>
+          <span>Rice & Grains</span>
+          <small>18 products</small>
+        </a>
+        <div class="category-card">
+          <div class="category-image">
+            <a href="#shop"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Leaves_of_Pandanus_amaryllifolius.jpg/500px-Leaves_of_Pandanus_amaryllifolius.jpg" alt="Pandan leaves"></a>
+            <span class="image-credit"><a href="https://commons.wikimedia.org/wiki/File:Leaves_of_Pandanus_amaryllifolius.jpg" target="_blank" rel="noopener">Pandan leaves by MKankesh</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></span>
+          </div>
+          <a class="category-title" href="#shop">Herbs</a>
+          <small>24 products</small>
+        </div>
+        <div class="category-card">
+          <div class="category-image">
+            <a href="#shop"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Chilli_plant_sprouting.jpg/500px-Chilli_plant_sprouting.jpg" alt="Chilli plant sprouting"></a>
+            <span class="image-credit"><a href="https://commons.wikimedia.org/wiki/File:Chilli_plant_sprouting.jpg" target="_blank" rel="noopener">Chilli sprout by Scientific apostle</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></span>
+          </div>
+          <a class="category-title" href="#shop">Plants</a>
+          <small>16 products</small>
+        </div>
+        <a class="category-card" href="#shop">
+          <div class="category-image"><img src="https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&fit=crop&w=500&q=85" alt="Farm supplies"></div>
+          <span>Farm Supplies</span>
+          <small>21 products</small>
+        </a>
+      </div>
+    </section>
+
+    <section class="products section" id="shop">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">Featured agricultural products</span>
+          <h2>Fresh picks</h2>
+        </div>
+        <div class="slider-actions">
+          <button type="button" aria-label="Previous products">←</button>
+          <button type="button" aria-label="Next products">→</button>
+        </div>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-image">
+            <span class="tag">Fresh</span>
+            <button class="heart" type="button" aria-label="Save organic kailan">♡</button>
+            <a href="product.html?id=organic-kailan"><img src="https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=600&q=85" alt="Organic kailan"></a>
+          </div>
+          <div class="product-info">
+            <span class="producer">Ranau Organic Farm</span>
+            <h3><a href="product.html?id=organic-kailan">Organic Kailan</a></h3>
+            <div class="product-bottom">
+              <div><strong>RM 8.50</strong><span>/ bundle</span></div>
+              <button class="add-button" type="button" aria-label="Add Organic Kailan to cart">+</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-image">
+            <span class="tag orange">Popular</span>
+            <button class="heart" type="button" aria-label="Save Sabah pineapples">♡</button>
+            <a href="product.html?id=sabah-pineapple"><img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?auto=format&fit=crop&w=600&q=85" alt="Sabah pineapples"></a>
+          </div>
+          <div class="product-info">
+            <span class="producer">Keningau Fruitiers</span>
+            <h3><a href="product.html?id=sabah-pineapple">Sabah Pineapple</a></h3>
+            <div class="product-bottom">
+              <div><strong>RM 6.00</strong><span>/ pc</span></div>
+              <button class="add-button" type="button" aria-label="Add Sabah Pineapple to cart">+</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-image">
+            <button class="heart" type="button" aria-label="Save red tomatoes">♡</button>
+            <a href="product.html?id=highland-tomatoes"><img src="https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=600&q=85" alt="Fresh tomatoes"></a>
+          </div>
+          <div class="product-info">
+            <span class="producer">Tambunan Highlands</span>
+            <h3><a href="product.html?id=highland-tomatoes">Highland Tomatoes</a></h3>
+            <div class="product-bottom">
+              <div><strong>RM 5.50</strong><span>/ 500g</span></div>
+              <button class="add-button" type="button" aria-label="Add Highland Tomatoes to cart">+</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-image">
+            <span class="tag">Local</span>
+            <button class="heart" type="button" aria-label="Save hill padi rice">♡</button>
+            <a href="product.html?id=hill-padi-rice"><img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=600&q=85" alt="Hill padi rice grains"></a>
+          </div>
+          <div class="product-info">
+            <span class="producer">Tuaran Heritage Rice</span>
+            <h3><a href="product.html?id=hill-padi-rice">Hill Padi Rice</a></h3>
+            <div class="product-bottom">
+              <div><strong>RM 18.00</strong><span>/ 2kg</span></div>
+              <button class="add-button" type="button" aria-label="Add Hill Padi Rice to cart">+</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="farmer-banner section" id="farmers">
+      <div class="banner-copy">
+        <span>Grow with TaniGo</span>
+        <h2>Are you a Sabah farmer?</h2>
+        <p>Reach more customers, grow your business, and bring Sabah's harvest to every table.</p>
+        <a href="grower.html">Open Grower Dashboard <span>→</span></a>
+      </div>
+      <div class="banner-image">
+        <img src="https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?auto=format&fit=crop&w=900&q=85" alt="Sabah farmer working in a field">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <a class="brand footer-brand" href="#"><span>Tani<span>Go</span></span></a>
+      <p>Sabah grown. Sabah loved.</p>
+      <div class="footer-links"><a href="#">About</a><a href="#">Contact</a><a href="#">Delivery</a><a href="#">Privacy</a></div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

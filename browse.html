@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse fresh produce from fictional Sabah growers on TaniGo.">
+  <title>Browse Produce | TaniGo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html" aria-label="TaniGo home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 44 44">
+            <path class="mark-stem" d="M22 36V18"/>
+            <path class="mark-leaf" d="M21 20C13 20 8 16 8 9c8-1 13 3 13 11Z"/>
+            <path class="mark-leaf" d="M23 16c1-8 6-12 13-12 1 7-4 12-13 12Z"/>
+            <path class="mark-ground" d="M12 36c6-4 14-4 20 0"/>
+          </svg>
+        </span>
+        <span>Tani<span>Go</span></span>
+      </a>
+      <nav class="main-nav" id="primary-navigation" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a class="active" href="browse.html">Shop</a>
+        <a href="index.html#categories">Categories</a>
+        <a href="grower.html">For Farmers</a>
+      </nav>
+      <button class="mobile-menu-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-navigation" data-mobile-menu-toggle>
+        <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div class="nav-actions">
+        <button class="icon-button" type="button" aria-label="Search">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>
+        </button>
+        <a class="icon-button" href="order.html" aria-label="View order summary">
+          <svg viewBox="0 0 24 24"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L20.5 8H6"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+          <span class="cart-count">0</span>
+        </a>
+        <a class="icon-button" href="reservations.html" aria-label="My Reservations" title="My Reservations">
+          <svg viewBox="0 0 24 24"><path d="M8 4H5v17h14V4h-3M9 3h6v4H9zM8 11h8M8 15h8M8 19h4"/></svg>
+        </a>
+        <button class="profile-button" type="button">My Account</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="browse-hero">
+      <div class="browse-hero-inner">
+        <span class="section-kicker">Fresh from local growers</span>
+        <h1>Browse Produce</h1>
+        <p>Discover the harvest of fictional farming families across Sabah.</p>
+      </div>
+    </section>
+
+    <section aria-label="Produce catalogue">
+      <div class="browse-toolbar">
+        <div class="browse-search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>
+          <input type="search" data-browse-search aria-label="Search produce" placeholder="Search produce or grower">
+        </div>
+        <div class="browse-selects">
+          <label>
+            <span>Location</span>
+            <select data-location-filter aria-label="Filter by location">
+              <option value="all">All locations</option>
+              <option value="Ranau">Ranau</option>
+              <option value="Keningau">Keningau</option>
+              <option value="Tambunan">Tambunan</option>
+              <option value="Beaufort">Beaufort</option>
+              <option value="Tuaran">Tuaran</option>
+              <option value="Kota Belud">Kota Belud</option>
+              <option value="Penampang">Penampang</option>
+              <option value="Tenom">Tenom</option>
+            </select>
+          </label>
+          <label>
+            <span>Pickup day</span>
+            <select data-pickup-filter aria-label="Filter by pickup day">
+              <option value="all">All days</option>
+              <option value="Mon">Monday</option>
+              <option value="Tue">Tuesday</option>
+              <option value="Wed">Wednesday</option>
+              <option value="Thu">Thursday</option>
+              <option value="Fri">Friday</option>
+              <option value="Sat">Saturday</option>
+            </select>
+          </label>
+        </div>
+        <label class="price-sort">
+          <span>Sort by</span>
+          <select data-price-sort aria-label="Sort by price">
+            <option value="default">Featured</option>
+            <option value="low-high">Price: Low to high</option>
+            <option value="high-low">Price: High to low</option>
+          </select>
+        </label>
+        <div class="filter-pills" aria-label="Filter produce">
+          <button class="active" type="button" data-category="all">All</button>
+          <button type="button" data-category="vegetables">Vegetables</button>
+          <button type="button" data-category="fruits">Fruits</button>
+          <button type="button" data-category="herbs">Herbs</button>
+          <button type="button" data-category="plants">Plants</button>
+          <button type="button" data-category="rice-and-grains">Rice & Grains</button>
+          <button type="button" data-category="farm-supplies">Farm Supplies</button>
+        </div>
+        <button class="clear-filters" type="button" data-clear-filters>Clear filters</button>
+      </div>
+
+      <div class="browse-products">
+        <article class="grower-card" data-category="vegetables" data-location="Ranau" data-pickup="Mon Thu" data-price="8.50">
+          <div class="grower-card-image"><a href="product.html?id=organic-kailan"><img src="https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=600&q=85" alt="Organic kailan"></a><span class="grower-location">Ranau</span></div>
+          <div class="grower-card-info"><span class="grower-name">Ranau Organic Farm</span><h2><a href="product.html?id=organic-kailan">Organic Kailan</a></h2><div class="product-details"><span>18 bundles available</span><span>Pickup: Mon & Thu</span></div><div class="grower-card-bottom"><div><strong>RM 8.50</strong><br><span>/ bundle</span></div><button type="button" aria-label="Add Organic Kailan to cart">+</button></div></div>
+        </article>
+        <article class="grower-card" data-category="fruits" data-location="Keningau" data-pickup="Tue Sat" data-price="6.00">
+          <div class="grower-card-image"><a href="product.html?id=sabah-pineapple"><img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?auto=format&fit=crop&w=600&q=85" alt="Sabah pineapple"></a><span class="grower-location">Keningau</span></div>
+          <div class="grower-card-info"><span class="grower-name">Keningau Fruitiers</span><h2><a href="product.html?id=sabah-pineapple">Sabah Pineapple</a></h2><div class="product-details"><span>32 pieces available</span><span>Pickup: Tue & Sat</span></div><div class="grower-card-bottom"><div><strong>RM 6.00</strong><br><span>/ piece</span></div><button type="button" aria-label="Add Sabah Pineapple to cart">+</button></div></div>
+        </article>
+        <article class="grower-card" data-category="vegetables" data-location="Tambunan" data-pickup="Wed Fri" data-price="5.50">
+          <div class="grower-card-image"><a href="product.html?id=highland-tomatoes"><img src="https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=600&q=85" alt="Highland tomatoes"></a><span class="grower-location">Tambunan</span></div>
+          <div class="grower-card-info"><span class="grower-name">Tambunan Highlands</span><h2><a href="product.html?id=highland-tomatoes">Highland Tomatoes</a></h2><div class="product-details"><span>24 packs available</span><span>Pickup: Wed & Fri</span></div><div class="grower-card-bottom"><div><strong>RM 5.50</strong><br><span>/ 500g</span></div><button type="button" aria-label="Add Highland Tomatoes to cart">+</button></div></div>
+        </article>
+        <article class="grower-card" data-category="fruits" data-location="Beaufort" data-pickup="Mon Fri" data-price="7.20">
+          <div class="grower-card-image"><a href="product.html?id=golden-pisang"><img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=600&q=85" alt="Fresh bananas"></a><span class="grower-location">Beaufort</span></div>
+          <div class="grower-card-info"><span class="grower-name">Beaufort Banana Grove</span><h2><a href="product.html?id=golden-pisang">Golden Pisang</a></h2><div class="product-details"><span>15 bunches available</span><span>Pickup: Mon & Fri</span></div><div class="grower-card-bottom"><div><strong>RM 7.20</strong><br><span>/ bunch</span></div><button type="button" aria-label="Add Golden Pisang to cart">+</button></div></div>
+        </article>
+        <article class="grower-card" data-category="herbs" data-location="Tuaran" data-pickup="Tue Thu" data-price="4.50">
+          <div class="grower-card-image"><a href="product.html?id=wild-pandan"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Leaves_of_Pandanus_amaryllifolius.jpg/500px-Leaves_of_Pandanus_amaryllifolius.jpg" alt="Fresh pandan leaves"></a><span class="grower-location">Tuaran</span><span class="image-credit"><a href="https://commons.wikimedia.org/wiki/File:Leaves_of_Pandanus_amaryllifolius.jpg" target="_blank" rel="noopener">Pandan leaves by MKankesh</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></span></div>
+          <div class="grower-card-info"><span class="grower-name">Tuaran Garden Herbs</span><h2><a href="product.html?id=wild-pandan">Wild Pandan</a></h2><div class="product-details"><span>40 bundles available</span><span>Pickup: Tue & Thu</span></div><div class="grower-card-bottom"><div><strong>RM 4.50</strong><br><span>/ bundle</span></div><button type="button" aria-label="Add Wild Pandan to cart">+</button></div></div>
+        </article>
+        <article class="grower-card" data-category="vegetables" data-location="Kota Belud" data-pickup="Wed Sat" data-price="9.80">
+          <div class="grower-card-image"><a href="product.html?id=local-pumpkin"><img src="https://images.unsplash.com/photo-1570586437263-ab629fccc818?auto=format&fit=crop&w=600&q=85" alt="Pumpkins"></a><span class="grower-location">Kota Belud</span></div>
+          <div class="grower-card-info"><span class="grower-name">Kota Belud Fields</span><h2><a href="product.html?id=local-pumpkin">Local Pumpkin</a></h2><div class="product-details"><span>12 kg available</span><span>Pickup: Wed & Sat</span></div><div class="grower-card-bottom"><div><strong>RM 9.80</strong><br><span>/ kg</span></div><button type="button" aria-label="Add Local Pumpkin to cart">+</button></div></div>
+        </article>
+        <article class="grower-card" data-category="plants" data-location="Penampang" data-pickup="Mon Thu" data-price="3.50">
+          <div class="grower-card-image"><a href="product.html?id=chilli-seedlings"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Chilli_plant_sprouting.jpg/500px-Chilli_plant_sprouting.jpg" alt="Chilli plant sprouting"></a><span class="grower-location">Penampang</span><span class="image-credit"><a href="https://commons.wikimedia.org/wiki/File:Chilli_plant_sprouting.jpg" target="_blank" rel="noopener">Chilli sprout by Scientific apostle</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></span></div>
+          <div class="grower-card-info"><span class="grower-name">Penampang Plant House</span><h2><a href="product.html?id=chilli-seedlings">Chilli Seedlings</a></h2><div class="product-details"><span>26 pots available</span><span>Pickup: Mon & Thu</span></div><div class="grower-card-bottom"><div><strong>RM 3.50</strong><br><span>/ pot</span></div><button type="button" aria-label="Add Chilli Seedlings to cart">+</button></div></div>
+        </article>
+        <article class="grower-card" data-category="fruits" data-location="Tenom" data-pickup="Thu Sat" data-price="38.00">
+          <div class="grower-card-image"><a href="product.html?id=hill-durian"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Durian_fruit_opened_PJ_DSC_0802.jpg" alt="Opened durian fruit"></a><span class="grower-location">Tenom</span></div>
+          <div class="grower-card-info"><span class="grower-name">Tenom Orchard Collective</span><h2><a href="product.html?id=hill-durian">Hill Durian</a></h2><div class="product-details"><span>8 pieces available</span><span>Pickup: Thu & Sat</span></div><div class="grower-card-bottom"><div><strong>RM 38.00</strong><br><span>/ piece</span></div><button type="button" aria-label="Add Hill Durian to cart">+</button></div></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <a class="brand footer-brand" href="index.html"><span>Tani<span>Go</span></span></a>
+      <p>Sabah grown. Sabah loved.</p>
+      <div class="footer-links"><a href="#">About</a><a href="#">Contact</a><a href="#">Delivery</a><a href="#">Privacy</a></div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

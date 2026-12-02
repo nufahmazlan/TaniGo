@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Product details from Sabah growers on TaniGo.">
+  <title>Product | TaniGo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html" aria-label="TaniGo home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 44 44">
+            <path class="mark-stem" d="M22 36V18"/>
+            <path class="mark-leaf" d="M21 20C13 20 8 16 8 9c8-1 13 3 13 11Z"/>
+            <path class="mark-leaf" d="M23 16c1-8 6-12 13-12 1 7-4 12-13 12Z"/>
+            <path class="mark-ground" d="M12 36c6-4 14-4 20 0"/>
+          </svg>
+        </span>
+        <span>Tani<span>Go</span></span>
+      </a>
+      <nav class="main-nav" id="primary-navigation" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a class="active" href="browse.html">Shop</a>
+        <a href="index.html#categories">Categories</a>
+        <a href="grower.html">For Farmers</a>
+      </nav>
+      <button class="mobile-menu-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-navigation" data-mobile-menu-toggle>
+        <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div class="nav-actions">
+        <button class="icon-button" type="button" aria-label="Search">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>
+        </button>
+        <a class="icon-button" href="order.html" aria-label="View order summary">
+          <svg viewBox="0 0 24 24"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L20.5 8H6"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+          <span class="cart-count">0</span>
+        </a>
+        <a class="icon-button" href="reservations.html" aria-label="My Reservations" title="My Reservations">
+          <svg viewBox="0 0 24 24"><path d="M8 4H5v17h14V4h-3M9 3h6v4H9zM8 11h8M8 15h8M8 19h4"/></svg>
+        </a>
+        <button class="profile-button" type="button">My Account</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="product-page">
+    <nav class="product-breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a><span>/</span><a href="browse.html">Browse Produce</a><span>/</span><span data-product-crumb>Product</span>
+    </nav>
+    <section class="product-detail" data-product-detail aria-live="polite">
+      <div class="product-detail-image">
+        <img data-product-image src="" alt="">
+        <div class="product-image-placeholder" data-product-placeholder hidden aria-hidden="true">🌱</div>
+        <span class="grower-location" data-product-location></span>
+        <span class="image-credit detail-image-credit" data-product-image-credit hidden></span>
+      </div>
+      <div class="product-detail-info">
+        <span class="section-kicker" data-product-category></span>
+        <h1 data-product-name>Loading product...</h1>
+        <p class="detail-grower">Grown by <strong data-product-grower></strong></p>
+        <div class="detail-price"><strong data-product-price></strong><span data-product-unit></span></div>
+        <p class="detail-description" data-product-description></p>
+        <div class="detail-facts">
+          <div><span>Available quantity</span><strong data-product-quantity></strong></div>
+          <div><span>Pickup days</span><strong data-product-pickup></strong></div>
+          <div><span>Pickup location</span><strong data-product-location-text></strong></div>
+        </div>
+        <div class="purchase-summary">
+          <label for="product-quantity">Quantity</label>
+          <input id="product-quantity" data-product-quantity-input type="number" min="1" step="1" value="1" inputmode="numeric">
+          <div class="detail-total"><span>Total</span><strong data-product-total></strong></div>
+        </div>
+        <button class="add-button detail-add-button" type="button" data-product-add>Reserve product</button>
+        <a class="back-to-produce" href="browse.html">← Back to Browse Produce</a>
+      </div>
+    </section>
+    <div class="product-not-found" data-product-not-found hidden>
+      <h1>Product not found</h1>
+      <p>That listing may no longer be available.</p>
+      <a class="back-to-produce" href="browse.html">Browse all produce →</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <a class="brand footer-brand" href="index.html"><span>Tani<span>Go</span></span></a>
+      <p>Sabah grown. Sabah loved.</p>
+      <div class="footer-links"><a href="#">About</a><a href="#">Contact</a><a href="#">Delivery</a><a href="#">Privacy</a></div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

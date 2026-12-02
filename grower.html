@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manage your agricultural product listings with the TaniGo Grower Dashboard.">
+  <title>Grower Dashboard | TaniGo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html" aria-label="TaniGo home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 44 44">
+            <path class="mark-stem" d="M22 36V18"/>
+            <path class="mark-leaf" d="M21 20C13 20 8 16 8 9c8-1 13 3 13 11Z"/>
+            <path class="mark-leaf" d="M23 16c1-8 6-12 13-12 1 7-4 12-13 12Z"/>
+            <path class="mark-ground" d="M12 36c6-4 14-4 20 0"/>
+          </svg>
+        </span>
+        <span>Tani<span>Go</span></span>
+      </a>
+      <nav class="main-nav" id="primary-navigation" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="browse.html">Shop</a>
+        <a href="index.html#categories">Categories</a>
+        <a class="active" href="grower.html">For Farmers</a>
+      </nav>
+      <button class="mobile-menu-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-navigation" data-mobile-menu-toggle>
+        <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div class="nav-actions">
+        <a class="profile-button" href="browse.html">Browse Produce</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="grower-dashboard" data-grower-dashboard>
+    <section class="dashboard-heading">
+      <div>
+        <span class="section-kicker">Grow with TaniGo</span>
+        <h1>Grower Dashboard</h1>
+        <p>Manage your produce listings, prices, stock, and pickup details.</p>
+      </div>
+      <span class="dashboard-farm"><span class="farm-dot"></span> Ranau Organic Farm</span>
+    </section>
+
+    <p class="dashboard-demo-note">Listings and buyer reservations are saved in this browser only. Reservations are grouped by grower, but this demo has no grower accounts or cross-device syncing.</p>
+
+    <section class="dashboard-stats" aria-label="Listing summary">
+      <article><span>Total listings</span><strong data-stat-listings>0</strong></article>
+      <article><span>Units in stock</span><strong data-stat-stock>0</strong></article>
+      <article><span>Low-stock products</span><strong data-stat-low-stock>0</strong></article>
+    </section>
+
+    <section class="dashboard-panel">
+      <div class="dashboard-panel-heading">
+        <div>
+          <span class="section-kicker">Your inventory</span>
+          <h2 data-form-heading>Publish a product</h2>
+        </div>
+        <button class="dashboard-add-button" type="button" data-new-product>+ Publish product</button>
+      </div>
+
+      <form class="grower-product-form" data-grower-form>
+        <input type="hidden" name="id">
+        <label>
+          Grower / farm name
+          <input name="grower" required maxlength="70" value="Ranau Organic Farm">
+        </label>
+        <label>
+          Product name
+          <input name="name" required maxlength="70" placeholder="e.g. Highland Carrots">
+        </label>
+        <label>
+          Category
+          <select name="category" required>
+            <option value="Vegetables">Vegetables</option>
+            <option value="Fruits">Fruits</option>
+            <option value="Herbs">Herbs</option>
+            <option value="Plants">Plants</option>
+            <option value="Rice & Grains">Rice & Grains</option>
+            <option value="Farm Supplies">Farm Supplies</option>
+          </select>
+        </label>
+        <label>
+          Price (RM)
+          <input name="price" type="number" min="0.01" step="0.01" required placeholder="0.00">
+        </label>
+        <label>
+          Price unit
+          <input name="priceUnit" required maxlength="24" placeholder="bundle, kg, piece">
+        </label>
+        <label>
+          Available quantity
+          <input name="stock" type="number" min="0" step="1" required placeholder="0">
+        </label>
+        <label>
+          Stock unit
+          <input name="stockUnit" required maxlength="24" placeholder="bundles">
+        </label>
+        <label>
+          Pickup location
+          <input name="location" required maxlength="48" placeholder="Ranau">
+        </label>
+        <label>
+          Pickup days
+          <input name="pickup" required maxlength="48" placeholder="Mon & Thu">
+        </label>
+        <label class="form-wide">
+          Image URL <span class="optional-label">Optional</span>
+          <input name="image" type="url" placeholder="https://example.com/produce.jpg">
+        </label>
+        <label class="form-wide">
+          Upload product image <span class="optional-label">Optional</span>
+          <input name="imageUpload" type="file" accept="image/jpeg,image/png,image/webp,image/gif">
+          <span class="field-help">JPEG, PNG, WebP, or GIF; maximum file size 5 MB. An uploaded file takes priority over the image URL.</span>
+        </label>
+        <label class="form-wide">
+          Product description <span class="optional-label">Optional</span>
+          <textarea name="description" rows="2" maxlength="240" placeholder="Describe your product"></textarea>
+        </label>
+        <div class="form-actions form-wide">
+          <button class="dashboard-save-button" type="submit" data-submit-label>Publish listing</button>
+          <button class="dashboard-cancel-button" type="button" data-cancel-edit hidden>Cancel edit</button>
+        </div>
+      </form>
+      <p class="dashboard-message" data-dashboard-message role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="dashboard-panel listing-panel">
+      <div class="dashboard-panel-heading">
+        <div>
+          <span class="section-kicker">Manage products</span>
+          <h2>Your listings</h2>
+        </div>
+      </div>
+      <div class="listing-table-wrap">
+        <table class="listing-table">
+          <thead>
+            <tr>
+              <th scope="col">Product</th>
+              <th scope="col">Price</th>
+              <th scope="col">Stock</th>
+              <th scope="col">Pickup</th>
+              <th scope="col">Actions</th>
+            </tr>
+          </thead>
+          <tbody data-listing-rows></tbody>
+        </table>
+      </div>
+      <p class="empty-listings" data-empty-listings hidden>No products yet. Publish your first listing above.</p>
+    </section>
+
+    <section class="dashboard-panel reservation-panel" aria-label="Buyer reservations">
+      <div class="dashboard-panel-heading">
+        <div>
+          <span class="section-kicker">Orders from buyers</span>
+          <h2>Buyer reservations</h2>
+        </div>
+      </div>
+      <div class="grower-reservations" data-grower-reservations></div>
+      <p class="empty-reservations" data-empty-reservations hidden>No buyer reservations yet.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <a class="brand footer-brand" href="index.html"><span>Tani<span>Go</span></span></a>
+      <p>Sabah grown. Sabah loved.</p>
+      <div class="footer-links"><a href="browse.html">Browse Produce</a><a href="index.html">Home</a></div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
