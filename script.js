@@ -594,10 +594,10 @@ if (productsContainer) {
         locationFilter.append(option);
       }
     });
-    applyBrowseFilters();
   } catch (error) {
     console.error("Could not load published produce.", error);
   }
+  applyBrowseFilters();
 }
 
 const productDetail = document.querySelector("[data-product-detail]");
